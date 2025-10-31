@@ -1,0 +1,146 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+#cadastro, #listagem, #relatorios {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Formulário */
+#formFuncionario div {
+    margin-bottom: 10px;
+}
+
+#formFuncionario label {
+    display: inline-block;
+    width: 100px;
+    font-weight: bold;
+}
+
+#formFuncionario input[type="text"],
+#formFuncionario input[type="number"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 200px;
+}
+
+#btnCadastrar, #btnCancelar {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+#btnCadastrar {
+    background-color: #5cb85c;
+    color: white;
+}
+
+#btnCadastrar:hover {
+    background-color: #4cae4c;
+}
+
+#btnCancelar {
+    background-color: #f0ad4e;
+    color: white;
+}
+
+#btnCancelar:hover {
+    background-color: #ec971f;
+}
+
+/* Tabela */
+#tabelaFuncionarios {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+#tabelaFuncionarios th, #tabelaFuncionarios td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+#tabelaFuncionarios th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+#tabelaFuncionarios tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+#tabelaFuncionarios button {
+    padding: 5px 10px;
+    margin-right: 5px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    color: white;
+}
+
+#tabelaFuncionarios button:nth-child(1) { /* Editar */
+    background-color: #007bff;
+}
+
+#tabelaFuncionarios button:nth-child(1):hover {
+    background-color: #0056b3;
+}
+
+#tabelaFuncionarios button:nth-child(2) { /* Excluir */
+    background-color: #dc3545;
+}
+
+#tabelaFuncionarios button:nth-child(2):hover {
+    background-color: #c82333;
+}
+
+/* Relatórios */
+#relatorios button {
+    padding: 10px 15px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #007bff;
+    background-color: #007bff;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#relatorios button:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+#resultadoRelatorio {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+}
+
+#resultadoRelatorio ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#resultadoRelatorio li {
+    margin-bottom: 5px;
+    padding: 5px;
+    border-bottom: 1px dotted #eee;
+}
